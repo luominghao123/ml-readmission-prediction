@@ -1,0 +1,17 @@
+{
+  "best_params": {
+    "max_depth": 4,
+    "min_child_weight": 5.0,
+    "n_estimators": 300,
+    "learning_rate": 0.07,
+    "l2_leaf_reg": 1.0,
+    "subsample": 0.5,
+    "colsample_bytree": 0.4,
+    "max_bins": 32
+  },
+  "grid_cv_auroc_mean": 0.6589842492284909,
+  "grid_cv_auroc_std": 0.0034646003303464485,
+  "grid_subsample_frac": 0.5,
+  "grid_n_splits": 3,
+  "seed": 20241220
+}
